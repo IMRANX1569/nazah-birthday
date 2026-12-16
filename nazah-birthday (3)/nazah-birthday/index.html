@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#cdb8f0" id="themeMeta">
+<title>Happy Birthday Nazah! 🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="sky"></div>
+<canvas id="confetti"></canvas>
+
+<button id="musicBtn" class="music-btn" aria-label="Toggle music" hidden>🎵</button>
+
+<main id="app">
+
+  <!-- PAGE 01 -->
+  <section class="page active" id="p1">
+    <button id="themeBtn" class="theme-btn" aria-label="Light or dark mode">🌙</button>
+    <div class="card-center">
+      <h1 class="big anim-text" data-text="Kireee! 👀"></h1>
+      <p class="sub anim-text" data-text="Don't Click the Button Bhulew!!?"></p>
+      <button class="btn" data-go="p2">Please Don't click here?</button>
+    </div>
+  </section>
+
+  <!-- PAGE 02 -->
+  <section class="page" id="p2">
+    <div class="card-center">
+      <div class="flag">JOY BANGLA</div>
+      <h1 class="big anim-text" data-text="HAPPY Victory Day of Bangladesh!"></h1>
+      <div class="dots"><span></span><span></span><span></span></div>
+    </div>
+  </section>
+
+  <!-- PAGE 03 -->
+  <section class="page" id="p3">
+    <div class="card-center">
+      <h1 class="huge shake">NVM.... 😂</h1>
+    </div>
+  </section>
+
+  <!-- PAGE 04 -->
+  <section class="page" id="p4">
+    <div class="card-center">
+      <div class="cake bounce">🎂</div>
+      <h1 class="huge rainbow anim-text" data-text="HAPPY BIRTHDAY NAZAH!!!"></h1>
+      <p class="script">May Allah fulfill all your wishes!! 💜</p>
+      <button class="btn" data-go="notes" id="toNotes">Ekhane Click korle kintu phone sesh!! ✨</button>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="page scroll" id="notes">
+    <div class="wrap">
+      <h2 class="title">In CASE u forgot 💌</h2>
+      <p class="hint">:-:</p>
+      <div class="grid" id="notesGrid"></div>
+      <button class="btn next hidden" data-go="museum" id="notesNext">Next: Kichu khomar PIC 📸</button>
+    </div>
+  </section>
+
+  <!-- MUSEUM -->
+  <section class="page scroll" id="museum">
+    <div class="wrap">
+      <h2 class="title"> Koti Takar Khoma 📸</h2>
+      <p class="hint">!  NAZAR NA LAAGE    !</p>
+      <div class="gallery" id="gallery"></div>
+      <button class="btn next" data-go="gifts">Click korlei Gifts!! 🎁</button>
+    </div>
+  </section>
+
+  <!-- GIFTS -->
+  <section class="page scroll" id="gifts">
+    <div class="wrap">
+      <h2 class="title"> Hae dibone ekdin Taka poysha hoile 🎁</h2>
+      <p class="hint">Akhn ei khelna e thikase!! </p>
+      <div class="grid gifts" id="giftGrid"></div>
+      <div id="giftMsg" class="gift-msg" aria-live="polite"></div>
+      <button class="btn next hidden" data-go="flower" id="giftsNext">Finally 🛜 </button>
+    </div>
+  </section>
+
+  <!-- FLOWER (auto 3s) -->
+  <section class="page" id="flower">
+    <div class="flower-wrap">
+      <h1 class="big anim-text" data-text="A flower for you... 🌸"></h1>
+      <div class="final-pic" id="flowerPic" hidden><img alt=""></div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="page scroll" id="final">
+    <div class="wrap center">
+      <div class="trophy bounce">🌻</div>
+      <h2 class="title big-title anim-text" data-text="A litte Wish!"></h2>
+      <div class="final-pic" id="finalPic" hidden><img alt=""></div>
+      <div class="wish">
+        <p>Dear <b>Nazah</b>,</p>
+        <p>Happy Birthday once again <b>Tahia Tasnim Nazah</b>! 🎉</p>
+        <p>Thanks for always staying beside. May this year bring you good grades, great food, zero stress and all the happiness you deserve. May Allah bless you!!! </p>
+        <p>Keep shining, keep smiling and keep being you. 🌟</p>
+        <p class="script"> GAME PAGOL 💜</p>
+      </div>
+      <div class="row">
+        <button class="btn" id="celebrate">YAY! 🎊</button>
+        <button class="btn ghost" id="replay">End of Beninging 🔁</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
